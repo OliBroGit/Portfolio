@@ -1,1 +1,61 @@
+<!DOCTYPE html>
+<!--
+Title
+Description
+Name, date
 
+credits or additional comments
+
+// -->
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Examples</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <section id="top">
+    </section>
+    <h1>Examples of Processing Work</h1>
+    <!-- Inner Page Navigation Links -->
+    <div class="innerPageLinks">
+        <a href="#character">Character</a>
+        <a href="#typography">Typography</a>
+        <a href="#video">Video</a>
+    </div>
+    <p>Introduction to your examples</p>
+    <section id="character">
+      <h2>Character</h2>
+ <img width="3386" height="1696" alt="face comp" src="https://github.com/user-attachments/assets/afc4fc72-899a-48a2-9e40-15d7a22e5743" />
+
+    </section>
+    
+    </section>
+    <section id="typography">
+    <h2>Typography</h2>
+    <img src = "media/example-title.png" width="595" height="634" alt= "typography example" />
+    </section>
+    
+        <section id="video">
+    <h2>Video</h2>
+     <video width="800" height="800" controls>
+        <source src="media/ProcessingCompositionMovie.mp4" type="video/mp4">
+        Video unavailable
+    </video>
+    </section>
+        <!-- Inner Page Navigation Links -->
+    <div class="innerPageLinks">
+        <a href="#top">Top</a>
+        <a href="#character">Character</a>
+        <a href="#typography">Typography</a>
+        <a href="#video">Video</a>
+    </div>
+    
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
