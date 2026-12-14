@@ -31,6 +31,13 @@ credits or additional comments
       <h2>Character</h2>
  <img width="3386" height="1696" alt="face comp" src="https://github.com/user-attachments/assets/afc4fc72-899a-48a2-9e40-15d7a22e5743" />
 
+<img width="418" height="257" alt="twineDesicoins" src="https://github.com/user-attachments/assets/cca247e6-d782-4b99-bc00-a5fb5d3e0c84" />
+<img width="641" height="677" alt="twineTree" src="https://github.com/user-attachments/assets/293133bf-f60b-406d-85f5-1a816fa73382" />
+
+
+
+
+
     </section>
     
     </section>
