@@ -41,7 +41,7 @@ credits or additional comments
 <img width="3530" height="1908" alt="abstract (1)" src="https://github.com/user-attachments/assets/f178a75e-a811-40ac-aaf4-184714120d83" />
 <img width="1778" height="878" alt="annotated-NumberGen png" src="https://github.com/user-attachments/assets/8946f133-84d8-417d-a09c-bf8d68370863" />
 
-
+<img width="1556" height="720" alt="Drawing app" src="https://github.com/user-attachments/assets/8c5c2d35-a5ca-4ed6-9553-e348fce9b5b8" />
     </section>
     
     </section>
